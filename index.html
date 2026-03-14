@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Scholarship Poster Generator</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+background:#f2f2f2;
+}
+
+input,select{
+width:250px;
+padding:10px;
+margin:5px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+padding:10px 20px;
+font-size:16px;
+background:#2196f3;
+color:white;
+border:none;
+border-radius:5px;
+}
+
+canvas{
+display:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>Create Scholarship Winner Poster</h2>
+
+<input type="text" id="name" placeholder="Student Name"><br>
+
+<input type="text" id="school" placeholder="School Name"><br>
+
+<select id="exam">
+<option value="">Select Exam</option>
+<option>LSS</option>
+<option>USS</option>
+<option>NMMS</option>
+</select><br>
+
+<input type="file" id="photo"><br><br>
+
+<button onclick="generatePoster()">CREATE POSTER</button>
+
+<br><br>
+
+<a id="download" style="display:none">
+<button>DOWNLOAD POSTER</button>
+</a>
+
+<canvas id="canvas" width="800" height="800"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
